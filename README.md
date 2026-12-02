@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Iowa
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Iowa, United States, which global-law reads at `united-states/iowa-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Iowa, United States, which global-law reads at `united-states/iowa/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Iowa in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 5,901 decisions from 1977-09-09 to the end of the source (N.W.2d).
